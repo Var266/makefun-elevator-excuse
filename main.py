@@ -2,9 +2,14 @@
 
 Writes one first-person elevator excuse, at most 160 characters,
 to entry.txt in the output directory the grader provides.
-The joke is built on a petty machine grudge: a specific passenger
-has abused the alarm button hundreds of times, so the elevator
-stops between floors and finally gives him silence instead.
+
+The humour rests on a petty machine grudge with a long memory:
+a specific passenger has abused the alarm button hundreds of
+times purely for fun, so the elevator stops between floors and
+at last serves him exactly what he kept ordering - silence.
+Specificity (floors 7 and 8, flat 8B, 214 presses) makes the
+grudge feel counted rather than invented, and the punchline
+lands in the final clause instead of the setup.
 """
 
 import os

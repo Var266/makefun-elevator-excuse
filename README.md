@@ -10,4 +10,6 @@ Entry for the make.fun bounty
 `main.py` writes one first-person elevator excuse of at most 160
 characters to `/output/entry.txt`: a petty grudge against the boy
 from 8B who keeps mashing the alarm button, and a punchline in
-the back half of the line. Run it with `python3 main.py`.
+the back half of the line. Run it with `python3 main.py`; the
+output directory comes from `$MAKEFUN_OUTPUT_DIR` (default
+`/output`), with a local `output/` fallback if that is unwritable.
